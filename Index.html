@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CNS Pharmacology Board Practice | Authored by Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-card">
+    
+    <!-- App Header & Author Credit -->
+    <header class="app-branding">
+      <span class="brand-title">PHARMACOLOGY MCQ</span>
+      <p class="author-tag">Created <strong>FEYISA ZEWUDE</strong></p>
+    </header>
+
+    <!-- Setup Screen (Topic & Quantity Selection) -->
+    <div id="setup-screen" class="setup-screen">
+      <h1>CNS Pharmacology Quiz</h1>
+      <p class="subtitle">Select a Specific Drug class.</p>
+      
+      <div class="input-group">
+        <label for="category-select">Drug class:</label>
+        <select id="category-select">
+          <option value="all">All CNS Topics (Full Question Bank)</option>
+          <option value="opioids">Opioid Analgesics & Antagonists</option>
+          <option value="sedatives">Sedatives, Hypnotics & Anxiolytics</option>
+          <option value="antidepressants">Antidepressants & Antipsychotics</option>
+          <option value="anesthetics">Local & General Anesthetics</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label for="question-count">Number of Questions:</label>
+        <select id="question-count">
+          <option value="5">5 Questions (Quick Review)</option>
+          <option value="10" selected>10 Questions (Standard)</option>
+          <option value="25">25 Questions (Board Practice)</option>
+          <option value="50">50 Questions (Comprehensive)</option>
+          <option value="100">100 Questions (Full Mock Exam)</option>
+        </select>
+      </div>
+
+      <button id="start-btn" class="btn primary">Start Quiz Session</button>
+    </div>
+
+    <!-- Active Quiz Screen -->
+    <div id="quiz-screen" class="hidden">
+      <div class="quiz-header">
+        <span id="progress">Question 1 of 10</span>
+        <span id="timer-badge" class="badge timer">Time: 15s</span>
+        <span id="score-badge" class="badge">Score: 0</span>
+      </div>
+
+      <div id="question-container">
+        <span id="category-badge" class="topic-tag">Opioids</span>
+        <h2 id="question-text">Loading question...</h2>
+        <div id="options-grid" class="options-grid"></div>
+      </div>
+
+      <!-- Pharmacological Rationale Box -->
+      <div id="explanation-box" class="explanation-box hidden">
+        <h4>Pharmacological Rationale:</h4>
+        <p id="explanation-text"></p>
+        <button id="next-btn" class="btn primary">Next Question ➔</button>
+      </div>
+    </div>
+
+    <!-- Final Score Summary Screen -->
+    <div id="result-screen" class="result-screen hidden">
+      <h2>Module Completed! 💊</h2>
+      <div class="score-circle">
+        <span id="final-percentage">0%</span>
+      </div>
+      <p id="final-score-text"></p>
+      <button id="restart-btn" class="btn primary">Configure New Quiz</button>
+    </div>
+
+    <!-- Footer Credit -->
+    <footer class="app-footer">
+      <p>For Medical students | Developed by <strong>FEYISA ZEWUDE</strong></p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
